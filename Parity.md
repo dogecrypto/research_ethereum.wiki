@@ -15,9 +15,12 @@ By default, Parity will also run a JSONRPC server on 127.0.0.1:8545 and a websoc
 parity
 ```
 
-kovanへつなげる
+testnetにつなげる
 
-
+```
+parity --chain ropsten
+parity --chain kovan
+```
 
 ## link
 
