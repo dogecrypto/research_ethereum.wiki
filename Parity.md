@@ -11,6 +11,8 @@ By default, Parity will also run a JSONRPC server on 127.0.0.1:8545 and a websoc
 
 ## 利用方法
 
+### 基本的な使い方
+
 ```
 parity
 ```
@@ -23,6 +25,15 @@ parity --chain kovan
 ```
 
 * https://wiki.parity.io/Basic-Usage
+
+### web3との連携方法
+
+```bash
+$ node
+> Web3 = require("web3")
+> web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"))
+> web3.eth.blockNumber
+```
 
 ## link
 
