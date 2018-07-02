@@ -35,6 +35,13 @@ $ node
 > web3.eth.blockNumber
 ```
 
+## 利用状況
+
+
+* https://www.ethernodes.org/network/1
+  * https://www.ethernodes.org/network/1/nodes
+  * 自分のIPアドレスとか指定すると、稼働状況が見れる
+
 ## link
 
 * https://www.parity.io/
