@@ -29,8 +29,12 @@ ganache-cli -p 8545 --networkId 50 --db ./0x_testrpc_snapshot -m "concert load c
 
 ## tips 
 
+`Note`: -m オプションなどを利用すると、一意のアカウントを作ることができる。
 
-Google Analyticsとの連携もできる
+----
+
+`Note`: Google Analyticsとの連携もできる
+
 ----
 
 `Note`: The first time you launch Ganache, you will be asked if you want to allow Google Analytics tracking. While optional, turning this on will help the development team gain more insight into how Ganache is used. This tracking is totally anonymous, and no account data or private keys will ever be shared. 
