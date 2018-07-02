@@ -22,6 +22,8 @@ parity --chain ropsten
 parity --chain kovan
 ```
 
+* https://wiki.parity.io/Basic-Usage
+
 ## link
 
 * https://www.parity.io/
