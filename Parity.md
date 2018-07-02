@@ -41,6 +41,7 @@ $ node
 * https://www.ethernodes.org/network/1
   * https://www.ethernodes.org/network/1/nodes
   * 自分のIPアドレスとか指定すると、稼働状況が見れる
+  * https://github.com/ethereum/ethereumj で実装したとのこと
 
 ## link
 
