@@ -26,7 +26,10 @@ parity --chain ropsten
 parity --chain kovan
 ```
 
+Chainnetは様々なオプションあり
+
 * https://wiki.parity.io/Basic-Usage
+* https://wiki.parity.io/Chain-specification
 
 ### web3との連携方法
 
