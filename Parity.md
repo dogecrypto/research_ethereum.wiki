@@ -43,8 +43,7 @@ $ node
 
 ## tips
 
-```
-How to get Parity sync quickly.
+### How to get Parity sync quickly.
 
 The quickest way of syncing Parity client with the top of the chain is achieved using Warp sync in combination with warp-barrier.
 
@@ -52,6 +51,20 @@ To make sure you get the most recent snapshot available and warp sync very close
 
 Read more about Warp sync (also called fastsync).
 ```
+
+### Mode comparision
+
+Client / Mode                     | Block Number   | Disk Space | CLI flags                |
+==================================|================|============|==========================|
+parity light                      | 5_600_000      |  89M       | --light                  |
+parity warp pruning fast -ancient | 5_600_000      |  20G       | --no-ancient-blocks      |
+parity warp pruning fast          | 5_600_000      |  82G       |                          |
+parity pruning fast               | 5_600_000      |  78G       | --no-warp                |
+parity pruning fast fatdb trace   | 5_600_000      | 108G       | --fat-db on --tracing on |
+parity pruning archive            | 5_600_000      | 1.1T       | --pruning archive        |
+
+
+### link
 
 * https://wiki.parity.io/FAQ#user-interface-wallet-and-dapps
 * https://wiki.parity.io/Warp-Sync-Snapshot-Format.html
