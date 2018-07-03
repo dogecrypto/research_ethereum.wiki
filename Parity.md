@@ -62,3 +62,4 @@ $ node
   * https://wiki.parity.io/FAQ
     * FAQ
   * https://wiki.parity.io/Docker
+  * https://wiki.parity.io/Mining
