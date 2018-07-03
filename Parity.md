@@ -57,3 +57,6 @@ $ node
 
 * https://paritytech.io/
 * https://paritytech.io/blog/
+
+* https://wiki.parity.io/FAQ
+  * FAQ
