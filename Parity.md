@@ -48,9 +48,7 @@ $ node
 * https://www.parity.io/
 * https://github.com/paritytech/
 
-* https://wiki.parity.io
-  * なかなか充実している
-  * https://github.com/paritytech/wiki
+
 * https://github.com/parity-js
 * https://github.com/parity-js/shell
   * parity ui
@@ -58,5 +56,9 @@ $ node
 * https://paritytech.io/
 * https://paritytech.io/blog/
 
-* https://wiki.parity.io/FAQ
-  * FAQ
+* https://wiki.parity.io
+  * なかなか充実している
+  * https://github.com/paritytech/wiki
+  * https://wiki.parity.io/FAQ
+    * FAQ
+  * https://wiki.parity.io/Docker
