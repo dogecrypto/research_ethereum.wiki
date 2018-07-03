@@ -1,5 +1,8 @@
 ## 概要
 
+
+## 使い方
+
 ## Tips
 
 * テストネットワークへの接続
@@ -9,6 +12,7 @@
 * private keyからのアカウントの作成
 
 ## link
+
 
 * https://github.com/ethereum/wiki/wiki/JavaScript-API
 
