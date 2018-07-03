@@ -82,6 +82,7 @@ parity pruning archive            | 5_600_000      | 1.1T       | --pruning arch
 
 * https://www.parity.io/
 * https://github.com/paritytech/
+  * レポジトリ200以上
 
 
 * https://github.com/parity-js
