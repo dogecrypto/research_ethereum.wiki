@@ -54,6 +54,9 @@ Read more about Warp sync (also called fastsync).
 ```
 
 * https://wiki.parity.io/FAQ#user-interface-wallet-and-dapps
+* https://wiki.parity.io/Warp-Sync-Snapshot-Format.html
+* https://stats.parity.io/
+
 ## 利用状況
 
 
