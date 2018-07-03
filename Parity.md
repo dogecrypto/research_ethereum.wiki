@@ -40,6 +40,20 @@ $ node
 > web3.eth.blockNumber
 ```
 
+
+## tips
+
+```
+How to get Parity sync quickly.
+
+The quickest way of syncing Parity client with the top of the chain is achieved using Warp sync in combination with warp-barrier.
+
+To make sure you get the most recent snapshot available and warp sync very close to the top of the chain, Parity >=v1.10.1 supports the flag --warp-barrier [NUM]. Replace [NUM] with the chain’s latest block number minus at least 10,000 blocks. Example: if latest block number is 5,633,123 you should launch parity --warp-barrier 5620000.
+
+Read more about Warp sync (also called fastsync).
+```
+
+* https://wiki.parity.io/FAQ#user-interface-wallet-and-dapps
 ## 利用状況
 
 
