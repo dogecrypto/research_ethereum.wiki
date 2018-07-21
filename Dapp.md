@@ -29,5 +29,10 @@
 - https://github.com/balance-io/balance-manager
   - UIのよいweb wallet
 
+- https://github.com/CryptoAgainstHumanity/crypto-against-humanity
+  - buy and sell card
+  - ropsten test network
+
+
 - https://github.com/MetaMask/metamask-extension/tree/develop/docs#documentation
 
