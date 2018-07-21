@@ -12,3 +12,4 @@
 - https://github.com/TrustWallet/dapps-browser
   - trustで利用されてるdapp browser
   - ネットワーク分岐されたdapp使う時に便利
+  - 大体把握済
