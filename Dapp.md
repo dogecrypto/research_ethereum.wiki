@@ -24,7 +24,7 @@
 - https://github.com/eth2phone/eth2phone-dapp
   - eth2phone
 
-
+- https://github.com/balance-io/balance-wallet
 
 - https://github.com/MetaMask/metamask-extension/tree/develop/docs#documentation
 
