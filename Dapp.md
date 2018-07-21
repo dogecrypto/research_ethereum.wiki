@@ -33,6 +33,10 @@
   - buy and sell card
   - ropsten test network
 
+- https://github.com/gnosis/pm-trading-ui
+  - gnosis trading ui
+
+
 
 - https://github.com/MetaMask/metamask-extension/tree/develop/docs#documentation
 
