@@ -26,5 +26,7 @@
 
 - https://github.com/balance-io/balance-wallet
 
+- https://github.com/balance-io/balance-manager
+
 - https://github.com/MetaMask/metamask-extension/tree/develop/docs#documentation
 
